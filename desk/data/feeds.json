@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T06:13:52Z",
+  "generatedAt": "2026-11-29T05:32:35Z",
   "sources": [
     {
       "name": "新智元",
@@ -18,6 +18,84 @@
     }
   ],
   "items": [
+    {
+      "source": "量子位",
+      "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+      "url": "https://www.qbitai.com/2026/11/513642.html",
+      "publishedAt": "2026-11-29T04:23:23Z"
+    },
+    {
+      "source": "量子位",
+      "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+      "url": "https://www.qbitai.com/2026/11/513627.html",
+      "publishedAt": "2026-11-29T04:20:03Z"
+    },
+    {
+      "source": "量子位",
+      "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+      "url": "https://www.qbitai.com/2026/11/513611.html",
+      "publishedAt": "2026-11-29T03:30:12Z"
+    },
+    {
+      "source": "量子位",
+      "title": "200亿美元…史上最贵AI自媒体",
+      "url": "https://www.qbitai.com/2026/11/513577.html",
+      "publishedAt": "2026-11-28T14:38:56Z"
+    },
+    {
+      "source": "量子位",
+      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+      "url": "https://www.qbitai.com/2026/11/513555.html",
+      "publishedAt": "2026-11-28T14:29:15Z"
+    },
+    {
+      "source": "量子位",
+      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+      "url": "https://www.qbitai.com/2026/11/513535.html",
+      "publishedAt": "2026-11-28T14:12:50Z"
+    },
+    {
+      "source": "量子位",
+      "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
+      "url": "https://www.qbitai.com/2026/11/513507.html",
+      "publishedAt": "2026-11-28T12:53:02Z"
+    },
+    {
+      "source": "量子位",
+      "title": "最新：黎曼猜想证明通过独立验证！",
+      "url": "https://www.qbitai.com/2026/11/513484.html",
+      "publishedAt": "2026-11-28T12:42:37Z"
+    },
+    {
+      "source": "量子位",
+      "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
+      "url": "https://www.qbitai.com/2026/11/513463.html",
+      "publishedAt": "2026-11-28T12:25:48Z"
+    },
+    {
+      "source": "量子位",
+      "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
+      "url": "https://www.qbitai.com/2026/11/513428.html",
+      "publishedAt": "2026-11-28T05:54:46Z"
+    },
+    {
+      "source": "机器之心",
+      "title": "AI自主优化昇腾Kernel：探索自己的RSI路径，引起Anthropic联合创始人Jack Clark关注",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651076822&idx=3&sn=cf2cdb6dd460200c737fd87e239c5f6c",
+      "publishedAt": "2026-11-28T04:00:00Z"
+    },
+    {
+      "source": "机器之心",
+      "title": "「兄弟，法庭见！」OpenAI反诉苹果窃密",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651076822&idx=2&sn=c88ee3f694b4e830cdc2e12fd66da9e6",
+      "publishedAt": "2026-11-28T04:00:00Z"
+    },
+    {
+      "source": "机器之心",
+      "title": "具身寒冬里，投资人还在给什么样的公司打钱？00后中科大团队白泽通境四个月融近亿",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651076822&idx=1&sn=5fd55da9ad7ea848921603193d83e63f",
+      "publishedAt": "2026-11-28T04:00:00Z"
+    },
     {
       "source": "新智元",
       "title": "Anthropic破发！史上最大IPO，4个交易日跌穿83美元",
@@ -73,18 +151,6 @@
       "publishedAt": "2026-11-28T00:00:32Z"
     },
     {
-      "source": "量子位",
-      "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
-      "url": "https://www.qbitai.com/2026/11/513352.html",
-      "publishedAt": "2026-11-27T14:07:33Z"
-    },
-    {
-      "source": "量子位",
-      "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
-      "url": "https://www.qbitai.com/2026/11/513346.html",
-      "publishedAt": "2026-11-27T11:18:24Z"
-    },
-    {
       "source": "机器之心",
       "title": "NeurIPS 2026｜基模告别重训！港科大、混元开源Rosetta：终结基模「学新忘旧」",
       "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651076720&idx=2&sn=d375259d0dfaea462ea23093a9ae08bd",
@@ -97,58 +163,10 @@
       "publishedAt": "2026-11-27T09:00:00Z"
     },
     {
-      "source": "量子位",
-      "title": "韦东奕再获大奖！攻克近140年数学难题，获两位院士共同提名",
-      "url": "https://www.qbitai.com/2026/11/513320.html",
-      "publishedAt": "2026-11-27T07:39:18Z"
-    },
-    {
-      "source": "量子位",
-      "title": "DeepSeek APP突然更新账单，网友：要收费了？",
-      "url": "https://www.qbitai.com/2026/11/513305.html",
-      "publishedAt": "2026-11-27T07:29:10Z"
-    },
-    {
-      "source": "量子位",
-      "title": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
-      "url": "https://www.qbitai.com/2026/11/513227.html",
-      "publishedAt": "2026-11-27T07:01:20Z"
-    },
-    {
       "source": "新智元",
       "title": "JustRUA ! 精简 harness框架让 GPT-6 在 RoboDojo 上从 29.7 分到 50.3 分",
       "url": "https://aiera.com.cn/2026/11/27/other/admin/125540/justrua-%e7%b2%be%e7%ae%80-harness%e6%a1%86%e6%9e%b6%e8%ae%a9-gpt-6-%e5%9c%a8-robodojo-%e4%b8%8a%e4%bb%8e-29-7-%e5%88%86%e5%88%b0-50-3-%e5%88%86/",
       "publishedAt": "2026-11-27T06:54:40Z"
-    },
-    {
-      "source": "量子位",
-      "title": "钛动科技 × 腾讯云达成战略合作，用AI打开企业全球增长新空间",
-      "url": "https://www.qbitai.com/2026/11/513194.html",
-      "publishedAt": "2026-11-27T04:05:56Z"
-    },
-    {
-      "source": "量子位",
-      "title": "蚂蚁灵波发布LingBot-Map 2.0，模型自己修正“空间记忆”，把地图画更准",
-      "url": "https://www.qbitai.com/2026/11/513211.html",
-      "publishedAt": "2026-11-27T04:05:18Z"
-    },
-    {
-      "source": "量子位",
-      "title": "20个AI Agents组队，4天狂跑350次实验，超越ClickBench最佳公开成绩",
-      "url": "https://www.qbitai.com/2026/11/513163.html",
-      "publishedAt": "2026-11-27T03:53:49Z"
-    },
-    {
-      "source": "量子位",
-      "title": "腾讯混元发布 Hy3D 3.6：高模表面更整洁、结构更清晰、刻画更细腻",
-      "url": "https://www.qbitai.com/2026/11/513155.html",
-      "publishedAt": "2026-11-27T03:45:19Z"
-    },
-    {
-      "source": "量子位",
-      "title": "具身公司抱团回应：通用大模型跨维打击？没那么简单",
-      "url": "https://www.qbitai.com/2026/11/513125.html",
-      "publishedAt": "2026-11-27T03:33:11Z"
     },
     {
       "source": "机器之心",
@@ -179,24 +197,6 @@
       "title": "通用大模型已经杀进来了，具身智能靠「微调续命」还能撑多久？",
       "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651076132&idx=1&sn=b275d89079bea4d585f24b284a83baa0",
       "publishedAt": "2026-11-25T03:10:00Z"
-    },
-    {
-      "source": "机器之心",
-      "title": "从2D图像到3D点云，机器人操作性能能提升多少？北大等团队提出JEPA4R",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651075852&idx=3&sn=c8d8005bb205d8b88bfb2215f9066f8b",
-      "publishedAt": "2026-11-24T03:05:00Z"
-    },
-    {
-      "source": "机器之心",
-      "title": "继黎曼猜想后，Claude给出VP≠VNP证明！通过Lean 4形式化验证",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651075852&idx=2&sn=b43990c90fd68a8fbf4fbe9d6d16f15b",
-      "publishedAt": "2026-11-24T03:05:00Z"
-    },
-    {
-      "source": "机器之心",
-      "title": "560B开源，医疗健康版DeepSeek来了！",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651075852&idx=1&sn=583b80f42ea942315343c859db884807",
-      "publishedAt": "2026-11-24T03:05:00Z"
     }
   ]
 }
