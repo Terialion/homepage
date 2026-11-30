@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T05:32:35Z",
+  "generatedAt": "2026-11-30T06:04:41Z",
   "sources": [
     {
       "name": "新智元",
@@ -20,6 +20,108 @@
   "items": [
     {
       "source": "量子位",
+      "title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
+      "url": "https://www.qbitai.com/2026/11/513824.html",
+      "publishedAt": "2026-11-30T03:49:14Z"
+    },
+    {
+      "source": "量子位",
+      "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
+      "url": "https://www.qbitai.com/2026/11/513820.html",
+      "publishedAt": "2026-11-30T03:41:09Z"
+    },
+    {
+      "source": "量子位",
+      "title": "3年20倍，自动驾驶卡车开始收「复利」",
+      "url": "https://www.qbitai.com/2026/11/513789.html",
+      "publishedAt": "2026-11-30T00:41:41Z"
+    },
+    {
+      "source": "新智元",
+      "title": "RSA之父弟子带Claude出手！捡机房闲置算力，10天拆开270位大数",
+      "url": "https://aiera.com.cn/2026/11/30/other/admin/125881/rsa%e4%b9%8b%e7%88%b6%e5%bc%9f%e5%ad%90%e5%b8%a6claude%e5%87%ba%e6%89%8b%ef%bc%81%e6%8d%a1%e6%9c%ba%e6%88%bf%e9%97%b2%e7%bd%ae%e7%ae%97%e5%8a%9b%ef%bc%8c10%e5%a4%a9%e6%8b%86%e5%bc%80270%e4%bd%8d/",
+      "publishedAt": "2026-11-30T00:03:53Z"
+    },
+    {
+      "source": "新智元",
+      "title": "Anthropic将成全球最赚钱公司！25岁AI股神167页绝密信刷屏",
+      "url": "https://aiera.com.cn/2026/11/30/other/admin/125869/anthropic%e5%b0%86%e6%88%90%e5%85%a8%e7%90%83%e6%9c%80%e8%b5%9a%e9%92%b1%e5%85%ac%e5%8f%b8%ef%bc%8125%e5%b2%81ai%e8%82%a1%e7%a5%9e167%e9%a1%b5%e7%bb%9d%e5%af%86%e4%bf%a1%e5%88%b7%e5%b1%8f/",
+      "publishedAt": "2026-11-30T00:03:34Z"
+    },
+    {
+      "source": "新智元",
+      "title": "人均套现2.8亿美元！Anthropic七位联创被曝：IPO当天套现近20亿美元",
+      "url": "https://aiera.com.cn/2026/11/30/other/admin/125840/%e4%ba%ba%e5%9d%87%e5%a5%97%e7%8e%b02-8%e4%ba%bf%e7%be%8e%e5%85%83%ef%bc%81anthropic%e4%b8%83%e4%bd%8d%e8%81%94%e5%88%9b%e8%a2%ab%e6%9b%9d%ef%bc%9aipo%e5%bd%93%e5%a4%a9%e5%a5%97%e7%8e%b0%e8%bf%9120/",
+      "publishedAt": "2026-11-30T00:03:05Z"
+    },
+    {
+      "source": "新智元",
+      "title": "马斯克下场炮轰！Claude被曝投毒AI科研，官方辟谣大翻车",
+      "url": "https://aiera.com.cn/2026/11/30/other/admin/125826/%e9%a9%ac%e6%96%af%e5%85%8b%e4%b8%8b%e5%9c%ba%e7%82%ae%e8%bd%b0%ef%bc%81claude%e8%a2%ab%e6%9b%9d%e6%8a%95%e6%af%92ai%e7%a7%91%e7%a0%94%ef%bc%8c%e5%ae%98%e6%96%b9%e8%be%9f%e8%b0%a3%e5%a4%a7%e7%bf%bb/",
+      "publishedAt": "2026-11-30T00:02:46Z"
+    },
+    {
+      "source": "新智元",
+      "title": "Anthropic拆毁数百万本纸书喂AI：人类知识，机器真造不出来？",
+      "url": "https://aiera.com.cn/2026/11/30/other/admin/125805/anthropic%e6%8b%86%e6%af%81%e6%95%b0%e7%99%be%e4%b8%87%e6%9c%ac%e7%ba%b8%e4%b9%a6%e5%96%82ai%ef%bc%9a%e4%ba%ba%e7%b1%bb%e7%9f%a5%e8%af%86%ef%bc%8c%e6%9c%ba%e5%99%a8%e7%9c%9f%e9%80%a0%e4%b8%8d%e5%87%ba/",
+      "publishedAt": "2026-11-30T00:02:22Z"
+    },
+    {
+      "source": "新智元",
+      "title": "全球AI数学大会战！48小时攻破2400道难题，幕后竟是18岁少年",
+      "url": "https://aiera.com.cn/2026/11/30/other/admin/125791/%e5%85%a8%e7%90%83ai%e6%95%b0%e5%ad%a6%e5%a4%a7%e4%bc%9a%e6%88%98%ef%bc%8148%e5%b0%8f%e6%97%b6%e6%94%bb%e7%a0%b42400%e9%81%93%e9%9a%be%e9%a2%98%ef%bc%8c%e5%b9%95%e5%90%8e%e7%ab%9f%e6%98%af18%e5%b2%81/",
+      "publishedAt": "2026-11-30T00:01:58Z"
+    },
+    {
+      "source": "新智元",
+      "title": "OpenAI、Claude撞车VP≠VNP！7.3万行Lean全绿，还不算完",
+      "url": "https://aiera.com.cn/2026/11/30/other/admin/125766/openai%e3%80%81claude%e6%92%9e%e8%bd%a6vp%e2%89%a0vnp%ef%bc%817-3%e4%b8%87%e8%a1%8clean%e5%85%a8%e7%bb%bf%ef%bc%8c%e8%bf%98%e4%b8%8d%e7%ae%97%e5%ae%8c/",
+      "publishedAt": "2026-11-30T00:01:29Z"
+    },
+    {
+      "source": "新智元",
+      "title": "Anthropic联创发文：2033年人类沦为AI翻译官！马斯克：奇点已经来了",
+      "url": "https://aiera.com.cn/2026/11/30/other/admin/125754/anthropic%e8%81%94%e5%88%9b%e5%8f%91%e6%96%87%ef%bc%9a2033%e5%b9%b4%e4%ba%ba%e7%b1%bb%e6%b2%a6%e4%b8%baai%e7%bf%bb%e8%af%91%e5%ae%98%ef%bc%81%e9%a9%ac%e6%96%af%e5%85%8b%ef%bc%9a%e5%a5%87%e7%82%b9/",
+      "publishedAt": "2026-11-30T00:01:12Z"
+    },
+    {
+      "source": "新智元",
+      "title": "RSA加密危险了？计算机大佬爆料：O/A在密码学领域取得重大突破！",
+      "url": "https://aiera.com.cn/2026/11/30/other/admin/125734/rsa%e5%8a%a0%e5%af%86%e5%8d%b1%e9%99%a9%e4%ba%86%ef%bc%9f%e8%ae%a1%e7%ae%97%e6%9c%ba%e5%a4%a7%e4%bd%ac%e7%88%86%e6%96%99%ef%bc%9ao-a%e5%9c%a8%e5%af%86%e7%a0%81%e5%ad%a6%e9%a2%86%e5%9f%9f%e5%8f%96/",
+      "publishedAt": "2026-11-30T00:00:29Z"
+    },
+    {
+      "source": "量子位",
+      "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+      "url": "https://www.qbitai.com/2026/11/513767.html",
+      "publishedAt": "2026-11-29T14:27:27Z"
+    },
+    {
+      "source": "量子位",
+      "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+      "url": "https://www.qbitai.com/2026/11/513753.html",
+      "publishedAt": "2026-11-29T14:27:14Z"
+    },
+    {
+      "source": "量子位",
+      "title": "腾讯AI赛马：WorkBuddy已立",
+      "url": "https://www.qbitai.com/2026/11/513721.html",
+      "publishedAt": "2026-11-29T06:48:54Z"
+    },
+    {
+      "source": "量子位",
+      "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+      "url": "https://www.qbitai.com/2026/11/513695.html",
+      "publishedAt": "2026-11-29T06:37:47Z"
+    },
+    {
+      "source": "量子位",
+      "title": "机器人也有“三折叠”了！明年量产进家庭",
+      "url": "https://www.qbitai.com/2026/11/513654.html",
+      "publishedAt": "2026-11-29T04:53:48Z"
+    },
+    {
+      "source": "量子位",
       "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
       "url": "https://www.qbitai.com/2026/11/513642.html",
       "publishedAt": "2026-11-29T04:23:23Z"
@@ -29,54 +131,6 @@
       "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
       "url": "https://www.qbitai.com/2026/11/513627.html",
       "publishedAt": "2026-11-29T04:20:03Z"
-    },
-    {
-      "source": "量子位",
-      "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
-      "url": "https://www.qbitai.com/2026/11/513611.html",
-      "publishedAt": "2026-11-29T03:30:12Z"
-    },
-    {
-      "source": "量子位",
-      "title": "200亿美元…史上最贵AI自媒体",
-      "url": "https://www.qbitai.com/2026/11/513577.html",
-      "publishedAt": "2026-11-28T14:38:56Z"
-    },
-    {
-      "source": "量子位",
-      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
-      "url": "https://www.qbitai.com/2026/11/513555.html",
-      "publishedAt": "2026-11-28T14:29:15Z"
-    },
-    {
-      "source": "量子位",
-      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-      "url": "https://www.qbitai.com/2026/11/513535.html",
-      "publishedAt": "2026-11-28T14:12:50Z"
-    },
-    {
-      "source": "量子位",
-      "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
-      "url": "https://www.qbitai.com/2026/11/513507.html",
-      "publishedAt": "2026-11-28T12:53:02Z"
-    },
-    {
-      "source": "量子位",
-      "title": "最新：黎曼猜想证明通过独立验证！",
-      "url": "https://www.qbitai.com/2026/11/513484.html",
-      "publishedAt": "2026-11-28T12:42:37Z"
-    },
-    {
-      "source": "量子位",
-      "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
-      "url": "https://www.qbitai.com/2026/11/513463.html",
-      "publishedAt": "2026-11-28T12:25:48Z"
-    },
-    {
-      "source": "量子位",
-      "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-      "url": "https://www.qbitai.com/2026/11/513428.html",
-      "publishedAt": "2026-11-28T05:54:46Z"
     },
     {
       "source": "机器之心",
@@ -103,54 +157,6 @@
       "publishedAt": "2026-11-28T00:04:23Z"
     },
     {
-      "source": "新智元",
-      "title": "GPT-6 Astra冲刺大一统理论，比黎曼猜想更震撼！奥特曼力转",
-      "url": "https://aiera.com.cn/2026/11/28/other/admin/125702/gpt-6-astra%e5%86%b2%e5%88%ba%e5%a4%a7%e4%b8%80%e7%bb%9f%e7%90%86%e8%ae%ba%ef%bc%8c%e6%af%94%e9%bb%8e%e6%9b%bc%e7%8c%9c%e6%83%b3%e6%9b%b4%e9%9c%87%e6%92%bc%ef%bc%81%e5%a5%a5%e7%89%b9%e6%9b%bc%e5%8a%9b/",
-      "publishedAt": "2026-11-28T00:04:05Z"
-    },
-    {
-      "source": "新智元",
-      "title": "Gemini 4 Carbon点亮8颗太阳！70年几何悬案告破，只用6页神级证明",
-      "url": "https://aiera.com.cn/2026/11/28/other/admin/125680/gemini-4-carbon%e7%82%b9%e4%ba%ae8%e9%a2%97%e5%a4%aa%e9%98%b3%ef%bc%8170%e5%b9%b4%e5%87%a0%e4%bd%95%e6%82%ac%e6%a1%88%e5%91%8a%e7%a0%b4%ef%bc%8c%e5%8f%aa%e7%94%a86%e9%a1%b5%e7%a5%9e%e7%ba%a7%e8%af%81/",
-      "publishedAt": "2026-11-28T00:03:37Z"
-    },
-    {
-      "source": "新智元",
-      "title": "Anthropic拆穿AI假遗忘！46万神经元动几十个，黑客知识就复活",
-      "url": "https://aiera.com.cn/2026/11/28/other/admin/125660/anthropic%e6%8b%86%e7%a9%bfai%e5%81%87%e9%81%97%e5%bf%98%ef%bc%8146%e4%b8%87%e7%a5%9e%e7%bb%8f%e5%85%83%e5%8a%a8%e5%87%a0%e5%8d%81%e4%b8%aa%ef%bc%8c%e9%bb%91%e5%ae%a2%e7%9f%a5%e8%af%86%e5%b0%b1/",
-      "publishedAt": "2026-11-28T00:03:18Z"
-    },
-    {
-      "source": "新智元",
-      "title": "1.9万Star中国开源神作2.0来了！灵波发布「空间记忆」双王炸",
-      "url": "https://aiera.com.cn/2026/11/28/other/admin/125648/1-9%e4%b8%87star%e4%b8%ad%e5%9b%bd%e5%bc%80%e6%ba%90%e7%a5%9e%e4%bd%9c2-0%e6%9d%a5%e4%ba%86%ef%bc%81%e7%81%b5%e6%b3%a2%e5%8f%91%e5%b8%83%e3%80%8c%e7%a9%ba%e9%97%b4%e8%ae%b0%e5%bf%86%e3%80%8d%e5%8f%8c/",
-      "publishedAt": "2026-11-28T00:02:58Z"
-    },
-    {
-      "source": "新智元",
-      "title": "冠军熬到109分钟才过的题，GPT 12分钟交对，Claude先写暴力验自己",
-      "url": "https://aiera.com.cn/2026/11/28/other/admin/125627/%e5%86%a0%e5%86%9b%e7%86%ac%e5%88%b0109%e5%88%86%e9%92%9f%e6%89%8d%e8%bf%87%e7%9a%84%e9%a2%98%ef%bc%8cgpt-12%e5%88%86%e9%92%9f%e4%ba%a4%e5%af%b9%ef%bc%8cclaude%e5%85%88%e5%86%99%e6%9a%b4%e5%8a%9b/",
-      "publishedAt": "2026-11-28T00:02:29Z"
-    },
-    {
-      "source": "新智元",
-      "title": "66款模型大横评！物理AI竟有这么多认知盲区？",
-      "url": "https://aiera.com.cn/2026/11/28/other/admin/125617/66%e6%ac%be%e6%a8%a1%e5%9e%8b%e5%a4%a7%e6%a8%aa%e8%af%84%ef%bc%81%e7%89%a9%e7%90%86ai%e7%ab%9f%e6%9c%89%e8%bf%99%e4%b9%88%e5%a4%9a%e8%ae%a4%e7%9f%a5%e7%9b%b2%e5%8c%ba%ef%bc%9f/",
-      "publishedAt": "2026-11-28T00:02:12Z"
-    },
-    {
-      "source": "新智元",
-      "title": "小鹏机器人拎麦开场，巴黎过招FSD！「超级大脑」蒸馏上车",
-      "url": "https://aiera.com.cn/2026/11/28/other/admin/125583/%e5%b0%8f%e9%b9%8f%e6%9c%ba%e5%99%a8%e4%ba%ba%e6%8b%8e%e9%ba%a6%e5%bc%80%e5%9c%ba%ef%bc%8c%e5%b7%b4%e9%bb%8e%e8%bf%87%e6%8b%9bfsd%ef%bc%81%e3%80%8c%e8%b6%85%e7%ba%a7%e5%a4%a7%e8%84%91%e3%80%8d/",
-      "publishedAt": "2026-11-28T00:01:20Z"
-    },
-    {
-      "source": "新智元",
-      "title": "教会Claude Code「先问再干」的人，也跳槽OpenAI了！",
-      "url": "https://aiera.com.cn/2026/11/28/other/admin/125554/%e6%95%99%e4%bc%9aclaude-code%e3%80%8c%e5%85%88%e9%97%ae%e5%86%8d%e5%b9%b2%e3%80%8d%e7%9a%84%e4%ba%ba%ef%bc%8c%e4%b9%9f%e8%b7%b3%e6%a7%bdopenai%e4%ba%86%ef%bc%81/",
-      "publishedAt": "2026-11-28T00:00:32Z"
-    },
-    {
       "source": "机器之心",
       "title": "NeurIPS 2026｜基模告别重训！港科大、混元开源Rosetta：终结基模「学新忘旧」",
       "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651076720&idx=2&sn=d375259d0dfaea462ea23093a9ae08bd",
@@ -161,12 +167,6 @@
       "title": "具身智能新一局，这家公司「出手」了",
       "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651076720&idx=1&sn=ef2ebbb2d6ecb322cf51296ebcd3d0c4",
       "publishedAt": "2026-11-27T09:00:00Z"
-    },
-    {
-      "source": "新智元",
-      "title": "JustRUA ! 精简 harness框架让 GPT-6 在 RoboDojo 上从 29.7 分到 50.3 分",
-      "url": "https://aiera.com.cn/2026/11/27/other/admin/125540/justrua-%e7%b2%be%e7%ae%80-harness%e6%a1%86%e6%9e%b6%e8%ae%a9-gpt-6-%e5%9c%a8-robodojo-%e4%b8%8a%e4%bb%8e-29-7-%e5%88%86%e5%88%b0-50-3-%e5%88%86/",
-      "publishedAt": "2026-11-27T06:54:40Z"
     },
     {
       "source": "机器之心",
