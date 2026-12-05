@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T12:53:58Z",
+  "generatedAt": "2026-12-05T05:57:04Z",
   "sources": [
     {
       "name": "新智元",
@@ -18,6 +18,42 @@
     }
   ],
   "items": [
+    {
+      "source": "机器之心",
+      "title": "NeurIPS 2026｜抛弃Mask，拥抱语音Token几何！GibbsTTS为度量诱导的离散流匹配补上两块关键拼图",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078367&idx=3&sn=16d2c6315ba326a40788ee40b6c3eba9",
+      "publishedAt": "2026-12-05T03:14:00Z"
+    },
+    {
+      "source": "机器之心",
+      "title": "别再把AI当外星生物：DeepMind新论文反击末日论",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078367&idx=2&sn=f2dcdb9f299fe2f6235b2d7a283e4dd5",
+      "publishedAt": "2026-12-05T03:14:00Z"
+    },
+    {
+      "source": "机器之心",
+      "title": "P=BQP传言引爆全网，OpenAI科学家紧急辟谣",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078367&idx=1&sn=62d917d115234b6669ce5509199b4871",
+      "publishedAt": "2026-12-05T03:14:00Z"
+    },
+    {
+      "source": "机器之心",
+      "title": "视线突然被挡，抓取成功率暴跌！BAVO-Bench与A-FAR让机器人学会主动找视野",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078299&idx=3&sn=2c257d38ff0e87f9ae26b59f627d3584",
+      "publishedAt": "2026-12-04T09:14:00Z"
+    },
+    {
+      "source": "机器之心",
+      "title": "尚未公开的密码学突破，让美国国家安全局紧急拉闸",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078299&idx=2&sn=86b826a7d7502c1c052e9b450fae49b0",
+      "publishedAt": "2026-12-04T09:14:00Z"
+    },
+    {
+      "source": "机器之心",
+      "title": "实测：观宇芯算最新开源仿真平台AsterMind（星鉴），如何解决太空算力规模化难题",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078299&idx=1&sn=7b87b0e078538f991ea708fae12207f3",
+      "publishedAt": "2026-12-04T09:14:00Z"
+    },
     {
       "source": "量子位",
       "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
@@ -101,42 +137,6 @@
       "title": "可灵开源VibeVideoAgent：为基于Coding的视频生成构建感知闭环",
       "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077612&idx=3&sn=4e3b81178829945a7926e4b7be587db7",
       "publishedAt": "2026-12-02T11:17:00Z"
-    },
-    {
-      "source": "机器之心",
-      "title": "GitHub万星大佬扎堆B站当UP主，中文AI开源有了第二主场",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077612&idx=2&sn=0d2aa0844495a8b976f126e65a6adbbb",
-      "publishedAt": "2026-12-02T11:17:00Z"
-    },
-    {
-      "source": "机器之心",
-      "title": "openPangu首发昇腾950低精度训练，全面解锁国产算力潜力",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077612&idx=1&sn=158eb3482f0e91037b23b4ca8b424492",
-      "publishedAt": "2026-12-02T11:17:00Z"
-    },
-    {
-      "source": "机器之心",
-      "title": "刚刚，DeepSeek开源！国产芯片扛起AI推理",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077466&idx=1&sn=64b030e7cc4b7fddb26fc361f5f2b81d",
-      "publishedAt": "2026-12-01T15:28:00Z"
-    },
-    {
-      "source": "机器之心",
-      "title": "比DSpark再提速40%！jetspec++让投机解码学会预判与自我修正",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077389&idx=3&sn=1da4ce6e26c108ec5f8ee54c6f864afe",
-      "publishedAt": "2026-12-01T03:36:00Z"
-    },
-    {
-      "source": "机器之心",
-      "title": "Claude找到后量子加密新弱点？Anthropic连发四篇论文，密码学家发出警告",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077389&idx=2&sn=8f780f4f84a4127c650e980dfb101fc2",
-      "publishedAt": "2026-12-01T03:36:00Z"
-    },
-    {
-      "source": "机器之心",
-      "title": "前阿里字节大模型核心团队出手：百万美元从零训出一线大模型",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077389&idx=1&sn=4bc632915933b89ae7f119dc644f6e6f",
-      "publishedAt": "2026-12-01T03:36:00Z"
     },
     {
       "source": "新智元",
