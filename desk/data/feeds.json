@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T09:45:43Z",
+  "generatedAt": "2026-12-09T09:34:10Z",
   "sources": [
     {
       "name": "新智元",
@@ -20,6 +20,54 @@
   "items": [
     {
       "source": "量子位",
+      "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+      "url": "https://www.qbitai.com/2026/12/516148.html",
+      "publishedAt": "2026-12-09T09:03:07Z"
+    },
+    {
+      "source": "量子位",
+      "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
+      "url": "https://www.qbitai.com/2026/12/516144.html",
+      "publishedAt": "2026-12-09T08:49:09Z"
+    },
+    {
+      "source": "量子位",
+      "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+      "url": "https://www.qbitai.com/2026/12/516116.html",
+      "publishedAt": "2026-12-09T08:26:20Z"
+    },
+    {
+      "source": "量子位",
+      "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+      "url": "https://www.qbitai.com/2026/12/516096.html",
+      "publishedAt": "2026-12-09T06:37:56Z"
+    },
+    {
+      "source": "量子位",
+      "title": "千问创作上线HappyWan，首次生成限时免费",
+      "url": "https://www.qbitai.com/2026/12/516091.html",
+      "publishedAt": "2026-12-09T02:36:50Z"
+    },
+    {
+      "source": "量子位",
+      "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+      "url": "https://www.qbitai.com/2026/12/516051.html",
+      "publishedAt": "2026-12-08T15:42:49Z"
+    },
+    {
+      "source": "量子位",
+      "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+      "url": "https://www.qbitai.com/2026/12/516032.html",
+      "publishedAt": "2026-12-08T15:31:18Z"
+    },
+    {
+      "source": "量子位",
+      "title": "倒计时1天！明天一起MEET2027！",
+      "url": "https://www.qbitai.com/2026/12/515992.html",
+      "publishedAt": "2026-12-08T10:33:26Z"
+    },
+    {
+      "source": "量子位",
       "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
       "url": "https://www.qbitai.com/2026/12/515980.html",
       "publishedAt": "2026-12-08T08:12:21Z"
@@ -31,52 +79,22 @@
       "publishedAt": "2026-12-08T05:59:40Z"
     },
     {
-      "source": "量子位",
-      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
-      "url": "https://www.qbitai.com/2026/12/515936.html",
-      "publishedAt": "2026-12-08T02:58:28Z"
+      "source": "机器之心",
+      "title": "NeurIPS 2026 | 手机摄像头实时测心率，清华、微面科技等提出首个连续流式心跳状态空间模型FacePhys",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078949&idx=3&sn=1c5fc08ba405846ace7e0247c22c0e8e",
+      "publishedAt": "2026-12-08T00:32:00Z"
     },
     {
-      "source": "量子位",
-      "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
-      "url": "https://www.qbitai.com/2026/12/515917.html",
-      "publishedAt": "2026-12-08T02:51:50Z"
+      "source": "机器之心",
+      "title": "6000余支团队角逐AI创新！第三届「兴智杯」总决赛深圳龙岗收官",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078949&idx=2&sn=9321bc9e7efd4a9ad8bf924dc64a7591",
+      "publishedAt": "2026-12-08T00:32:00Z"
     },
     {
-      "source": "量子位",
-      "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
-      "url": "https://www.qbitai.com/2026/12/515914.html",
-      "publishedAt": "2026-12-08T02:50:12Z"
-    },
-    {
-      "source": "量子位",
-      "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
-      "url": "https://www.qbitai.com/2026/12/515904.html",
-      "publishedAt": "2026-12-08T02:39:47Z"
-    },
-    {
-      "source": "量子位",
-      "title": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
-      "url": "https://www.qbitai.com/2026/12/515899.html",
-      "publishedAt": "2026-12-08T02:34:04Z"
-    },
-    {
-      "source": "量子位",
-      "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
-      "url": "https://www.qbitai.com/2026/12/515891.html",
-      "publishedAt": "2026-12-08T01:01:02Z"
-    },
-    {
-      "source": "量子位",
-      "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
-      "url": "https://www.qbitai.com/2026/12/515883.html",
-      "publishedAt": "2026-12-08T00:50:07Z"
-    },
-    {
-      "source": "量子位",
-      "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
-      "url": "https://www.qbitai.com/2026/12/515849.html",
-      "publishedAt": "2026-12-07T10:21:18Z"
+      "source": "机器之心",
+      "title": "刚刚，具身Scaling Law被改写！500小时跑赢5000小时",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078949&idx=1&sn=a251fd046648e09c4eadaa1efa6713b6",
+      "publishedAt": "2026-12-08T00:32:00Z"
     },
     {
       "source": "机器之心",
@@ -179,24 +197,6 @@
       "title": "NeurIPS 2026｜抛弃Mask，拥抱语音Token几何！GibbsTTS为度量诱导的离散流匹配补上两块关键拼图",
       "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078367&idx=3&sn=16d2c6315ba326a40788ee40b6c3eba9",
       "publishedAt": "2026-12-05T03:14:00Z"
-    },
-    {
-      "source": "机器之心",
-      "title": "别再把AI当外星生物：DeepMind新论文反击末日论",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078367&idx=2&sn=f2dcdb9f299fe2f6235b2d7a283e4dd5",
-      "publishedAt": "2026-12-05T03:14:00Z"
-    },
-    {
-      "source": "机器之心",
-      "title": "P=BQP传言引爆全网，OpenAI科学家紧急辟谣",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078367&idx=1&sn=62d917d115234b6669ce5509199b4871",
-      "publishedAt": "2026-12-05T03:14:00Z"
-    },
-    {
-      "source": "机器之心",
-      "title": "视线突然被挡，抓取成功率暴跌！BAVO-Bench与A-FAR让机器人学会主动找视野",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078299&idx=3&sn=2c257d38ff0e87f9ae26b59f627d3584",
-      "publishedAt": "2026-12-04T09:14:00Z"
     }
   ]
 }
