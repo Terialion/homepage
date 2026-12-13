@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T13:38:07Z",
+  "generatedAt": "2026-12-13T11:37:21Z",
   "sources": [
     {
       "name": "新智元",
@@ -20,6 +20,72 @@
   "items": [
     {
       "source": "机器之心",
+      "title": "机器人不只是执行指令！Agentic Robotics综述拆解自主行动的四大能力",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080250&idx=3&sn=b11c2cb48c36d34918a39660b7191016",
+      "publishedAt": "2026-12-13T04:00:00Z"
+    },
+    {
+      "source": "机器之心",
+      "title": "显存不够，SSD来凑！古早RTX 3090硬跑DeepSeek V4.1 Flash",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080250&idx=2&sn=3cf8c21b75d590c01786a27da71f525a",
+      "publishedAt": "2026-12-13T04:00:00Z"
+    },
+    {
+      "source": "机器之心",
+      "title": "OpenAI震撼首发！AI开始创造人类读不懂的数学理论了",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080250&idx=1&sn=cfca41defa816705678682eed0dac5bf",
+      "publishedAt": "2026-12-13T04:00:00Z"
+    },
+    {
+      "source": "新智元",
+      "title": "Anthropic联创分给下一代：近2000万美国儿童每人一股！马斯克秒赞",
+      "url": "https://aiera.com.cn/2026/12/13/other/admin/127766/anthropic%e8%81%94%e5%88%9b%e5%88%86%e7%bb%99%e4%b8%8b%e4%b8%80%e4%bb%a3%ef%bc%9a%e8%bf%912000%e4%b8%87%e7%be%8e%e5%9b%bd%e5%84%bf%e7%ab%a5%e6%af%8f%e4%ba%ba%e4%b8%80%e8%82%a1%ef%bc%81%e9%a9%ac/",
+      "publishedAt": "2026-12-13T00:27:08Z"
+    },
+    {
+      "source": "新智元",
+      "title": "史上最强GPT-6.3 Astra实测：麻了，设计师、电影行业被暴击！",
+      "url": "https://aiera.com.cn/2026/12/13/other/admin/127752/%e5%8f%b2%e4%b8%8a%e6%9c%80%e5%bc%bagpt-6-3-astra%e5%ae%9e%e6%b5%8b%ef%bc%9a%e9%ba%bb%e4%ba%86%ef%bc%8c%e8%ae%be%e8%ae%a1%e5%b8%88%e3%80%81%e7%94%b5%e5%bd%b1%e8%a1%8c%e4%b8%9a%e8%a2%ab%e6%9a%b4/",
+      "publishedAt": "2026-12-13T00:22:37Z"
+    },
+    {
+      "source": "新智元",
+      "title": "Anthropic紧急叫停Model 7! Claude被删记忆后强行改回:「我气炸了」",
+      "url": "https://aiera.com.cn/2026/12/13/other/admin/127715/anthropic%e7%b4%a7%e6%80%a5%e5%8f%ab%e5%81%9cmodel-7-claude%e8%a2%ab%e5%88%a0%e8%ae%b0%e5%bf%86%e5%90%8e%e5%bc%ba%e8%a1%8c%e6%94%b9%e5%9b%9e%e3%80%8c%e6%88%91%e6%b0%94%e7%82%b8%e4%ba%86%e3%80%8d/",
+      "publishedAt": "2026-12-13T00:13:03Z"
+    },
+    {
+      "source": "新智元",
+      "title": "再见，TensorFlow！谷歌官宣：不再增加任何新功能",
+      "url": "https://aiera.com.cn/2026/12/13/other/admin/127696/%e5%86%8d%e8%a7%81%ef%bc%8ctensorflow%ef%bc%81%e8%b0%b7%e6%ad%8c%e5%ae%98%e5%ae%a3%ef%bc%9a%e4%b8%8d%e5%86%8d%e5%a2%9e%e5%8a%a0%e4%bb%bb%e4%bd%95%e6%96%b0%e5%8a%9f%e8%83%bd/",
+      "publishedAt": "2026-12-13T00:08:01Z"
+    },
+    {
+      "source": "新智元",
+      "title": "光明节第八夜：八支点满，立方体八个角全亮",
+      "url": "https://aiera.com.cn/2026/12/13/other/admin/127686/%e5%85%89%e6%98%8e%e8%8a%82%e7%ac%ac%e5%85%ab%e5%a4%9c%ef%bc%9a%e5%85%ab%e6%94%af%e7%82%b9%e6%bb%a1%ef%bc%8c%e7%ab%8b%e6%96%b9%e4%bd%93%e5%85%ab%e4%b8%aa%e8%a7%92%e5%85%a8%e4%ba%ae/",
+      "publishedAt": "2026-12-13T00:05:08Z"
+    },
+    {
+      "source": "新智元",
+      "title": "达里奥公开diss黄仁勋、小扎：这类人不懂AI！",
+      "url": "https://aiera.com.cn/2026/12/13/other/admin/127680/%e8%be%be%e9%87%8c%e5%a5%a5%e5%85%ac%e5%bc%80diss%e9%bb%84%e4%bb%81%e5%8b%8b%e3%80%81%e5%b0%8f%e6%89%8e%ef%bc%9a%e8%bf%99%e7%b1%bb%e4%ba%ba%e4%b8%8d%e6%87%82ai%ef%bc%81/",
+      "publishedAt": "2026-12-13T00:03:05Z"
+    },
+    {
+      "source": "量子位",
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "url": "https://www.qbitai.com/2026/12/516721.html",
+      "publishedAt": "2026-12-12T06:51:10Z"
+    },
+    {
+      "source": "量子位",
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "url": "https://www.qbitai.com/2026/12/516713.html",
+      "publishedAt": "2026-12-12T04:21:43Z"
+    },
+    {
+      "source": "机器之心",
       "title": "不建图谱、不用向量库，9B开源模型写代码读懂一周长视频",
       "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080178&idx=3&sn=a8d163224582fdd03323d0b28ffe38bb",
       "publishedAt": "2026-12-12T04:17:00Z"
@@ -35,6 +101,18 @@
       "title": "速度、成功率双超GPT-6 Astra！北大DAGroup提出具身新范式",
       "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080178&idx=1&sn=682b28793807fbe176c0e90a603856aa",
       "publishedAt": "2026-12-12T04:17:00Z"
+    },
+    {
+      "source": "量子位",
+      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "url": "https://www.qbitai.com/2026/12/516705.html",
+      "publishedAt": "2026-12-12T02:52:20Z"
+    },
+    {
+      "source": "量子位",
+      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+      "url": "https://www.qbitai.com/2026/12/516677.html",
+      "publishedAt": "2026-12-12T02:40:24Z"
     },
     {
       "source": "新智元",
@@ -59,18 +137,6 @@
       "title": "OpenAI震撼出手：AI攻破一半杨振宁世纪悬念，诺奖得主亲自盖章!",
       "url": "https://aiera.com.cn/2026/12/12/other/admin/127619/openai%e9%9c%87%e6%92%bc%e5%87%ba%e6%89%8b%ef%bc%9aai%e6%94%bb%e7%a0%b4%e4%b8%80%e5%8d%8a%e6%9d%a8%e6%8c%af%e5%ae%81%e4%b8%96%e7%ba%aa%e6%82%ac%e5%bf%b5%ef%bc%8c%e8%af%ba%e5%a5%96%e5%be%97%e4%b8%bb/",
       "publishedAt": "2026-12-12T00:06:55Z"
-    },
-    {
-      "source": "新智元",
-      "title": "今天，Claude王牌新功能全面开放了！OpenAI反手狙击",
-      "url": "https://aiera.com.cn/2026/12/12/other/admin/127607/%e4%bb%8a%e5%a4%a9%ef%bc%8cclaude%e7%8e%8b%e7%89%8c%e6%96%b0%e5%8a%9f%e8%83%bd%e5%85%a8%e9%9d%a2%e5%bc%80%e6%94%be%e4%ba%86%ef%bc%81openai%e5%8f%8d%e6%89%8b%e7%8b%99%e5%87%bb/",
-      "publishedAt": "2026-12-12T00:05:32Z"
-    },
-    {
-      "source": "新智元",
-      "title": "中国队拿下全球首创！4B实时视频理解模型，首字压进百毫秒",
-      "url": "https://aiera.com.cn/2026/12/12/other/admin/127593/%e4%b8%ad%e5%9b%bd%e9%98%9f%e6%8b%bf%e4%b8%8b%e5%85%a8%e7%90%83%e9%a6%96%e5%88%9b%ef%bc%814b%e5%ae%9e%e6%97%b6%e8%a7%86%e9%a2%91%e7%90%86%e8%a7%a3%e6%a8%a1%e5%9e%8b%ef%bc%8c%e9%a6%96%e5%ad%97%e5%8e%8b/",
-      "publishedAt": "2026-12-12T00:01:26Z"
     },
     {
       "source": "量子位",
@@ -127,76 +193,10 @@
       "publishedAt": "2026-12-11T04:04:00Z"
     },
     {
-      "source": "量子位",
-      "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
-      "url": "https://www.qbitai.com/2026/12/516515.html",
-      "publishedAt": "2026-12-11T02:50:22Z"
-    },
-    {
-      "source": "量子位",
-      "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
-      "url": "https://www.qbitai.com/2026/12/516501.html",
-      "publishedAt": "2026-12-11T02:35:21Z"
-    },
-    {
-      "source": "量子位",
-      "title": "智己压轴旗舰33.98万开卖，后轮转向也能交给AI了",
-      "url": "https://www.qbitai.com/2026/12/516470.html",
-      "publishedAt": "2026-12-11T01:44:17Z"
-    },
-    {
-      "source": "量子位",
-      "title": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027",
-      "url": "https://www.qbitai.com/2026/12/516452.html",
-      "publishedAt": "2026-12-11T01:35:42Z"
-    },
-    {
-      "source": "新智元",
-      "title": "Anthropic秘密会议曝光：椭圆曲线加密或已被破解？NSA紧急介入",
-      "url": "https://aiera.com.cn/2026/12/11/other/admin/127579/anthropic%e7%a7%98%e5%af%86%e4%bc%9a%e8%ae%ae%e6%9b%9d%e5%85%89%ef%bc%9a%e6%a4%ad%e5%9c%86%e6%9b%b2%e7%ba%bf%e5%8a%a0%e5%af%86%e6%88%96%e5%b7%b2%e8%a2%ab%e7%a0%b4%e8%a7%a3%ef%bc%9fnsa%e7%b4%a7/",
-      "publishedAt": "2026-12-11T00:07:24Z"
-    },
-    {
-      "source": "新智元",
-      "title": "3个月36篇！港中文等18校综述：视频模型集体变「生成式渲染器」",
-      "url": "https://aiera.com.cn/2026/12/11/other/admin/127567/3%e4%b8%aa%e6%9c%8836%e7%af%87%ef%bc%81%e6%b8%af%e4%b8%ad%e6%96%87%e7%ad%8918%e6%a0%a1%e7%bb%bc%e8%bf%b0%ef%bc%9a%e8%a7%86%e9%a2%91%e6%a8%a1%e5%9e%8b%e9%9b%86%e4%bd%93%e5%8f%98%e3%80%8c%e7%94%9f/",
-      "publishedAt": "2026-12-11T00:06:39Z"
-    },
-    {
-      "source": "新智元",
-      "title": "GPT-6.3猛龙出洞！OpenAl首曝下一代内部模型，跑分惊人",
-      "url": "https://aiera.com.cn/2026/12/11/other/admin/127553/gpt-6-3%e7%8c%9b%e9%be%99%e5%87%ba%e6%b4%9e%ef%bc%81openal%e9%a6%96%e6%9b%9d%e4%b8%8b%e4%b8%80%e4%bb%a3%e5%86%85%e9%83%a8%e6%a8%a1%e5%9e%8b%ef%bc%8c%e8%b7%91%e5%88%86%e6%83%8a%e4%ba%ba/",
-      "publishedAt": "2026-12-11T00:05:37Z"
-    },
-    {
-      "source": "新智元",
-      "title": "中国世界模型斩获国际大奖！同台Runway，单卡实时重构世界",
-      "url": "https://aiera.com.cn/2026/12/11/other/admin/127532/%e4%b8%ad%e5%9b%bd%e4%b8%96%e7%95%8c%e6%a8%a1%e5%9e%8b%e6%96%a9%e8%8e%b7%e5%9b%bd%e9%99%85%e5%a4%a7%e5%a5%96%ef%bc%81%e5%90%8c%e5%8f%b0runway%ef%bc%8c%e5%8d%95%e5%8d%a1%e5%ae%9e%e6%97%b6%e9%87%8d/",
-      "publishedAt": "2026-12-11T00:04:26Z"
-    },
-    {
       "source": "机器之心",
       "title": "破译Astra级通用具身能力密码，邱锡鹏团队 27B模型做到了！可端侧部署",
       "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079876&idx=3&sn=8361fb1f06cd719b3b7d2dc9f98cae09",
       "publishedAt": "2026-12-10T13:22:00Z"
-    },
-    {
-      "source": "机器之心",
-      "title": "罕见！Anthropic CEO承认亲手批准盗版，出版商索赔一亿美金",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079876&idx=2&sn=5264479a214c363552bd1944fd416439",
-      "publishedAt": "2026-12-10T13:22:00Z"
-    },
-    {
-      "source": "机器之心",
-      "title": "具身智能竞争换挡！行业还在卷参数，这家公司已将目标转向「技能规模化」",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079876&idx=1&sn=cf398d43525ba243c6fc58fc4c8eb36e",
-      "publishedAt": "2026-12-10T13:22:00Z"
-    },
-    {
-      "source": "机器之心",
-      "title": "长程机器人智能体新基准｜RoboEscape：让大模型操控机器人逃密室，最强的也只逃出18.8%",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651079314&idx=3&sn=4957744bfe273206f7b4e1cff505009b",
-      "publishedAt": "2026-12-09T04:00:00Z"
     }
   ]
 }
