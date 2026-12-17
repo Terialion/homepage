@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T10:57:51Z",
+  "generatedAt": "2026-12-17T04:37:12Z",
   "sources": [
     {
       "name": "新智元",
@@ -20,9 +20,87 @@
   "items": [
     {
       "source": "新智元",
+      "title": "OpenAI用自家AI造辣椒芯片，最高碾压英伟达17倍！",
+      "url": "https://aiera.com.cn/2026/12/17/other/admin/128194/openai%e7%94%a8%e8%87%aa%e5%ae%b6ai%e9%80%a0%e8%be%a3%e6%a4%92%e8%8a%af%e7%89%87%ef%bc%8c%e6%9c%80%e9%ab%98%e7%a2%be%e5%8e%8b%e8%8b%b1%e4%bc%9f%e8%be%be17%e5%80%8d%ef%bc%81/",
+      "publishedAt": "2026-12-17T00:04:15Z"
+    },
+    {
+      "source": "新智元",
+      "title": "缅怀中国AI先驱！汤晓鸥逝世3周年，48岁的徐一华也走了",
+      "url": "https://aiera.com.cn/2026/12/17/other/admin/128184/%e7%bc%85%e6%80%80%e4%b8%ad%e5%9b%bdai%e5%85%88%e9%a9%b1%ef%bc%81%e6%b1%a4%e6%99%93%e9%b8%a5%e9%80%9d%e4%b8%963%e5%91%a8%e5%b9%b4%ef%bc%8c48%e5%b2%81%e7%9a%84%e5%be%90%e4%b8%80%e5%8d%8e%e4%b9%9f/",
+      "publishedAt": "2026-12-17T00:03:55Z"
+    },
+    {
+      "source": "新智元",
+      "title": "ChatGPT Skydive月费500刀只够用2.7小时？国产开源2B把全模态交互塞进百元开发板",
+      "url": "https://aiera.com.cn/2026/12/17/other/admin/128166/chatgpt-skydive%e6%9c%88%e8%b4%b9500%e5%88%80%e5%8f%aa%e5%a4%9f%e7%94%a82-7%e5%b0%8f%e6%97%b6%ef%bc%9f%e5%9b%bd%e4%ba%a7%e5%bc%80%e6%ba%902b%e6%8a%8a%e5%85%a8%e6%a8%a1%e6%80%81%e4%ba%a4%e4%ba%92/",
+      "publishedAt": "2026-12-17T00:03:27Z"
+    },
+    {
+      "source": "新智元",
+      "title": "MiniMax M4成国产AI新顶流！论文自曝核心机密：全架构突破算力显存限制",
+      "url": "https://aiera.com.cn/2026/12/17/other/admin/128149/minimax-m4%e6%88%90%e5%9b%bd%e4%ba%a7ai%e6%96%b0%e9%a1%b6%e6%b5%81%ef%bc%81%e8%ae%ba%e6%96%87%e8%87%aa%e6%9b%9d%e6%a0%b8%e5%bf%83%e6%9c%ba%e5%af%86%ef%bc%9a%e5%85%a8%e6%9e%b6%e6%9e%84%e7%aa%81/",
+      "publishedAt": "2026-12-17T00:03:07Z"
+    },
+    {
+      "source": "新智元",
+      "title": "Anthropic联创：明年AI十倍于今！RSI或提前至2027",
+      "url": "https://aiera.com.cn/2026/12/17/other/admin/128132/anthropic%e8%81%94%e5%88%9b%ef%bc%9a%e6%98%8e%e5%b9%b4ai%e5%8d%81%e5%80%8d%e4%ba%8e%e4%bb%8a%ef%bc%81rsi%e6%88%96%e6%8f%90%e5%89%8d%e8%87%b32027/",
+      "publishedAt": "2026-12-17T00:02:49Z"
+    },
+    {
+      "source": "新智元",
+      "title": "ICML’26 | 拒答不等于安全！加固推理与终答，有害分降低89.6%",
+      "url": "https://aiera.com.cn/2026/12/17/other/admin/128119/icml26-%e6%8b%92%e7%ad%94%e4%b8%8d%e7%ad%89%e4%ba%8e%e5%ae%89%e5%85%a8%ef%bc%81%e5%8a%a0%e5%9b%ba%e6%8e%a8%e7%90%86%e4%b8%8e%e7%bb%88%e7%ad%94%ef%bc%8c%e6%9c%89%e5%ae%b3%e5%88%86%e9%99%8d%e4%bd%8e/",
+      "publishedAt": "2026-12-17T00:02:17Z"
+    },
+    {
+      "source": "新智元",
+      "title": "今天，全网都被GPT-6.3震了：碎纸、微信打码、屏幕密码全还原",
+      "url": "https://aiera.com.cn/2026/12/17/other/admin/128104/%e4%bb%8a%e5%a4%a9%ef%bc%8c%e5%85%a8%e7%bd%91%e9%83%bd%e8%a2%abgpt-6-3%e9%9c%87%e4%ba%86%ef%bc%9a%e7%a2%8e%e7%ba%b8%e3%80%81%e5%be%ae%e4%bf%a1%e6%89%93%e7%a0%81%e3%80%81%e5%b1%8f%e5%b9%95%e5%af%86/",
+      "publishedAt": "2026-12-17T00:01:57Z"
+    },
+    {
+      "source": "新智元",
+      "title": "Agent大战，豆包工作跑到了前面！日活破千万，ARR超65亿元",
+      "url": "https://aiera.com.cn/2026/12/17/other/admin/128080/agent%e5%a4%a7%e6%88%98%ef%bc%8c%e8%b1%86%e5%8c%85%e5%b7%a5%e4%bd%9c%e8%b7%91%e5%88%b0%e4%ba%86%e5%89%8d%e9%9d%a2%ef%bc%81%e6%97%a5%e6%b4%bb%e7%a0%b4%e5%8d%83%e4%b8%87%ef%bc%8carr%e8%b6%8565%e4%ba%bf/",
+      "publishedAt": "2026-12-17T00:01:30Z"
+    },
+    {
+      "source": "机器之心",
+      "title": "用隐状态给自己「看病」：EvoReasoner靠PCA几何孵化专家级联，推理步数减半、错误率降近七成",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081103&idx=3&sn=131163c4ff76babb58fc6d7121ad76ba",
+      "publishedAt": "2026-12-16T13:43:00Z"
+    },
+    {
+      "source": "机器之心",
+      "title": "Anthropic内部曝光：5300名员工，4.3万个Agent，AI工作时长暴增500倍",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081103&idx=2&sn=1b67ebd1fc90ac938ca1f70d485afd06",
+      "publishedAt": "2026-12-16T13:43:00Z"
+    },
+    {
+      "source": "机器之心",
+      "title": "火山引擎亮出Managed Agents！一个API搞定Agent托管",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081103&idx=1&sn=e8fb054b654d0b4080d73bd880194be8",
+      "publishedAt": "2026-12-16T13:43:00Z"
+    },
+    {
+      "source": "新智元",
       "title": "火山引擎发布豆包座舱助手双擎版，与AIVA联合首发AI座舱新体验",
       "url": "https://aiera.com.cn/2026/12/16/other/admin/128054/%e7%81%ab%e5%b1%b1%e5%bc%95%e6%93%8e%e5%8f%91%e5%b8%83%e8%b1%86%e5%8c%85%e5%ba%a7%e8%88%b1%e5%8a%a9%e6%89%8b%e5%8f%8c%e6%93%8e%e7%89%88%ef%bc%8c%e4%b8%8eaiva%e8%81%94%e5%90%88%e9%a6%96%e5%8f%91ai/",
       "publishedAt": "2026-12-16T10:44:21Z"
+    },
+    {
+      "source": "量子位",
+      "title": "李连杰，已经在用Seedance 2.6了！",
+      "url": "https://www.qbitai.com/2026/12/517567.html",
+      "publishedAt": "2026-12-16T10:43:47Z"
+    },
+    {
+      "source": "量子位",
+      "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+      "url": "https://www.qbitai.com/2026/12/517585.html",
+      "publishedAt": "2026-12-16T10:42:32Z"
     },
     {
       "source": "新智元",
@@ -31,28 +109,40 @@
       "publishedAt": "2026-12-16T10:23:53Z"
     },
     {
-      "source": "新智元",
-      "title": "OpenAI出大事了！金主都在集体跑路，奥特曼派出GPT-6.3救火",
-      "url": "https://aiera.com.cn/2026/12/16/other/admin/128041/openai%e5%87%ba%e5%a4%a7%e4%ba%8b%e4%ba%86%ef%bc%81%e9%87%91%e4%b8%bb%e9%83%bd%e5%9c%a8%e9%9b%86%e4%bd%93%e8%b7%91%e8%b7%af%ef%bc%8c%e5%a5%a5%e7%89%b9%e6%9b%bc%e6%b4%be%e5%87%bagpt-6-3%e6%95%91/",
-      "publishedAt": "2026-12-16T00:02:48Z"
+      "source": "量子位",
+      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+      "url": "https://www.qbitai.com/2026/12/517538.html",
+      "publishedAt": "2026-12-16T09:43:28Z"
     },
     {
-      "source": "新智元",
-      "title": "刚刚，GPT用26倍手速闪电操控电脑！人类已经插不上手了",
-      "url": "https://aiera.com.cn/2026/12/16/other/admin/128026/%e5%88%9a%e5%88%9a%ef%bc%8cgpt%e7%94%a826%e5%80%8d%e6%89%8b%e9%80%9f%e9%97%aa%e7%94%b5%e6%93%8d%e6%8e%a7%e7%94%b5%e8%84%91%ef%bc%81%e4%ba%ba%e7%b1%bb%e5%b7%b2%e7%bb%8f%e6%8f%92%e4%b8%8d%e4%b8%8a/",
-      "publishedAt": "2026-12-16T00:02:10Z"
+      "source": "量子位",
+      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+      "url": "https://www.qbitai.com/2026/12/517531.html",
+      "publishedAt": "2026-12-16T07:33:27Z"
     },
     {
-      "source": "新智元",
-      "title": "ChatGPT正式上线重大改版，Chat与Work合二为一！",
-      "url": "https://aiera.com.cn/2026/12/16/other/admin/128005/chatgpt%e6%ad%a3%e5%bc%8f%e4%b8%8a%e7%ba%bf%e9%87%8d%e5%a4%a7%e6%94%b9%e7%89%88%ef%bc%8cchat%e4%b8%8ework%e5%90%88%e4%ba%8c%e4%b8%ba%e4%b8%80%ef%bc%81/",
-      "publishedAt": "2026-12-16T00:01:35Z"
+      "source": "量子位",
+      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+      "url": "https://www.qbitai.com/2026/12/517527.html",
+      "publishedAt": "2026-12-16T07:17:20Z"
     },
     {
-      "source": "新智元",
-      "title": "国产算力双旗舰登场！直指十万亿参数大模型",
-      "url": "https://aiera.com.cn/2026/12/16/other/admin/127992/%e5%9b%bd%e4%ba%a7%e7%ae%97%e5%8a%9b%e5%8f%8c%e6%97%97%e8%88%b0%e7%99%bb%e5%9c%ba%ef%bc%81%e7%9b%b4%e6%8c%87%e5%8d%81%e4%b8%87%e4%ba%bf%e5%8f%82%e6%95%b0%e5%a4%a7%e6%a8%a1%e5%9e%8b/",
-      "publishedAt": "2026-12-16T00:01:15Z"
+      "source": "量子位",
+      "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+      "url": "https://www.qbitai.com/2026/12/517519.html",
+      "publishedAt": "2026-12-16T01:45:06Z"
+    },
+    {
+      "source": "量子位",
+      "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+      "url": "https://www.qbitai.com/2026/12/517511.html",
+      "publishedAt": "2026-12-16T01:18:27Z"
+    },
+    {
+      "source": "量子位",
+      "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
+      "url": "https://www.qbitai.com/2026/12/517503.html",
+      "publishedAt": "2026-12-16T00:30:35Z"
     },
     {
       "source": "量子位",
@@ -73,60 +163,6 @@
       "publishedAt": "2026-12-15T11:05:05Z"
     },
     {
-      "source": "量子位",
-      "title": "国产超节点，“旗舰”来了！",
-      "url": "https://www.qbitai.com/2026/12/517388.html",
-      "publishedAt": "2026-12-15T10:59:50Z"
-    },
-    {
-      "source": "新智元",
-      "title": "阿卡夏推出叽哩AI、白泽AI双产品矩阵，重构口播视频AI生产全链路",
-      "url": "https://aiera.com.cn/2026/12/15/other/admin/127985/%e9%98%bf%e5%8d%a1%e5%a4%8f%e6%8e%a8%e5%87%ba%e5%8f%bd%e5%93%a9ai%e3%80%81%e7%99%bd%e6%b3%bdai%e5%8f%8c%e4%ba%a7%e5%93%81%e7%9f%a9%e9%98%b5%ef%bc%8c%e9%87%8d%e6%9e%84%e5%8f%a3%e6%92%ad%e8%a7%86/",
-      "publishedAt": "2026-12-15T10:20:59Z"
-    },
-    {
-      "source": "量子位",
-      "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
-      "url": "https://www.qbitai.com/2026/12/517377.html",
-      "publishedAt": "2026-12-15T09:41:45Z"
-    },
-    {
-      "source": "量子位",
-      "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
-      "url": "https://www.qbitai.com/2026/12/517350.html",
-      "publishedAt": "2026-12-15T08:49:21Z"
-    },
-    {
-      "source": "量子位",
-      "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
-      "url": "https://www.qbitai.com/2026/12/517336.html",
-      "publishedAt": "2026-12-15T08:30:13Z"
-    },
-    {
-      "source": "量子位",
-      "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
-      "url": "https://www.qbitai.com/2026/12/517316.html",
-      "publishedAt": "2026-12-15T07:36:40Z"
-    },
-    {
-      "source": "新智元",
-      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
-      "url": "https://aiera.com.cn/2026/12/15/other/admin/127980/%e5%8d%8e%e4%b8%ba%e4%ba%91%e6%90%ba%e6%89%8b%e4%bb%bb%e6%84%8f%e9%97%a8%e3%80%81%e5%85%83%e6%b1%90%e5%8f%91%e5%b8%83%e5%a4%9a%e5%9c%ba%e6%99%af%e4%ba%a4%e4%ba%92ai%e7%a1%ac%e4%bb%b6%e8%a7%a3%e5%86%b3/",
-      "publishedAt": "2026-12-15T07:01:30Z"
-    },
-    {
-      "source": "量子位",
-      "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
-      "url": "https://www.qbitai.com/2026/12/517305.html",
-      "publishedAt": "2026-12-15T05:58:57Z"
-    },
-    {
-      "source": "量子位",
-      "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
-      "url": "https://www.qbitai.com/2026/12/517293.html",
-      "publishedAt": "2026-12-15T04:17:01Z"
-    },
-    {
       "source": "机器之心",
       "title": "数字对上≠真复现！Google提出ReproBridge重塑论文复现评测",
       "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080768&idx=3&sn=374471481690576f3dc3eed9e4c8ce42",
@@ -145,24 +181,6 @@
       "publishedAt": "2026-12-15T03:34:00Z"
     },
     {
-      "source": "新智元",
-      "title": "AI新时代 共建新生态丨2026昇腾开源软件大会在京成功举办",
-      "url": "https://aiera.com.cn/2026/12/15/other/admin/127977/ai%e6%96%b0%e6%97%b6%e4%bb%a3-%e5%85%b1%e5%bb%ba%e6%96%b0%e7%94%9f%e6%80%81%e4%b8%a82026%e6%98%87%e8%85%be%e5%bc%80%e6%ba%90%e8%bd%af%e4%bb%b6%e5%a4%a7%e4%bc%9a%e5%9c%a8%e4%ba%ac%e6%88%90%e5%8a%9f/",
-      "publishedAt": "2026-12-15T02:53:11Z"
-    },
-    {
-      "source": "量子位",
-      "title": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
-      "url": "https://www.qbitai.com/2026/12/517263.html",
-      "publishedAt": "2026-12-15T01:58:15Z"
-    },
-    {
-      "source": "新智元",
-      "title": "震撼，OpenAI扩展黎曼猜想验证全通过！Claude 23分钟验完",
-      "url": "https://aiera.com.cn/2026/12/15/other/admin/127966/%e9%9c%87%e6%92%bc%ef%bc%8copenai%e6%89%a9%e5%b1%95%e9%bb%8e%e6%9b%bc%e7%8c%9c%e6%83%b3%e9%aa%8c%e8%af%81%e5%85%a8%e9%80%9a%e8%bf%87%ef%bc%81claude-23%e5%88%86%e9%92%9f%e9%aa%8c%e5%ae%8c/",
-      "publishedAt": "2026-12-15T00:04:58Z"
-    },
-    {
       "source": "机器之心",
       "title": "刚刚，DeepSeek更新V4.1-Flash-1214",
       "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080703&idx=1&sn=5678453959baf6b3e93d3e929016a92e",
@@ -179,24 +197,6 @@
       "title": "墨奇智能MoRA-World：机器人自己的「虚拟练兵场」",
       "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080622&idx=2&sn=0e60c333545ea91020bed7a350ff760d",
       "publishedAt": "2026-12-14T06:59:00Z"
-    },
-    {
-      "source": "机器之心",
-      "title": "带团队这次我选TRAE！专业岗位全配齐，7×24小时在线协作",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080622&idx=1&sn=1f1f3436cbb69c04b1670e017acdb3cb",
-      "publishedAt": "2026-12-14T06:59:00Z"
-    },
-    {
-      "source": "机器之心",
-      "title": "机器人不只是执行指令！Agentic Robotics综述拆解自主行动的四大能力",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080250&idx=3&sn=b11c2cb48c36d34918a39660b7191016",
-      "publishedAt": "2026-12-13T04:00:00Z"
-    },
-    {
-      "source": "机器之心",
-      "title": "显存不够，SSD来凑！古早RTX 3090硬跑DeepSeek V4.1 Flash",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080250&idx=2&sn=3cf8c21b75d590c01786a27da71f525a",
-      "publishedAt": "2026-12-13T04:00:00Z"
     }
   ]
 }
