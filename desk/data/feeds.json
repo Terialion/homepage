@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T03:53:17Z",
+  "generatedAt": "2026-12-19T03:49:08Z",
   "sources": [
     {
       "name": "新智元",
@@ -20,51 +20,99 @@
   "items": [
     {
       "source": "新智元",
-      "title": "清华博士后联手GPT-6.3，挑战41年椭圆曲线难题！10小时找出新解",
-      "url": "https://aiera.com.cn/2026/12/18/other/admin/128312/%e6%b8%85%e5%8d%8e%e5%8d%9a%e5%a3%ab%e5%90%8e%e8%81%94%e6%89%8bgpt-6-3%ef%bc%8c%e6%8c%91%e6%88%9841%e5%b9%b4%e6%a4%ad%e5%9c%86%e6%9b%b2%e7%ba%bf%e9%9a%be%e9%a2%98%ef%bc%8110%e5%b0%8f%e6%97%b6%e6%89%be/",
-      "publishedAt": "2026-12-18T00:03:56Z"
+      "title": "OpenAI最强模型，刚刚攻破加强版费马大定理",
+      "url": "https://aiera.com.cn/2026/12/19/other/admin/128436/openai%e6%9c%80%e5%bc%ba%e6%a8%a1%e5%9e%8b%ef%bc%8c%e5%88%9a%e5%88%9a%e6%94%bb%e7%a0%b4%e5%8a%a0%e5%bc%ba%e7%89%88%e8%b4%b9%e9%a9%ac%e5%a4%a7%e5%ae%9a%e7%90%86/",
+      "publishedAt": "2026-12-19T00:27:05Z"
     },
     {
       "source": "新智元",
-      "title": "刚刚，GPT-6.3满分通关ARC-AGI-3！同日攻克丘成桐四极小球面猜想",
-      "url": "https://aiera.com.cn/2026/12/18/other/admin/128299/%e5%88%9a%e5%88%9a%ef%bc%8cgpt-6-3%e6%bb%a1%e5%88%86%e9%80%9a%e5%85%b3arc-agi-3%ef%bc%81%e5%90%8c%e6%97%a5%e6%94%bb%e5%85%8b%e4%b8%98%e6%88%90%e6%a1%90%e5%9b%9b%e6%9e%81%e5%b0%8f%e7%90%83%e9%9d%a2/",
-      "publishedAt": "2026-12-18T00:03:26Z"
+      "title": "2027，超级智能之年：新智元英雄帖",
+      "url": "https://aiera.com.cn/2026/12/19/other/admin/128427/2027%ef%bc%8c%e8%b6%85%e7%ba%a7%e6%99%ba%e8%83%bd%e4%b9%8b%e5%b9%b4%ef%bc%9a%e6%96%b0%e6%99%ba%e5%85%83%e8%8b%b1%e9%9b%84%e5%b8%96/",
+      "publishedAt": "2026-12-19T00:26:46Z"
     },
     {
       "source": "新智元",
-      "title": "刚刚，谷歌全新模型Gemini Titanium上线！",
-      "url": "https://aiera.com.cn/2026/12/18/other/admin/128285/%e5%88%9a%e5%88%9a%ef%bc%8c%e8%b0%b7%e6%ad%8c%e5%85%a8%e6%96%b0%e6%a8%a1%e5%9e%8bgemini-titanium%e4%b8%8a%e7%ba%bf%ef%bc%81/",
-      "publishedAt": "2026-12-18T00:02:59Z"
+      "title": "两年了，AI打宝可梦，终拿天梯第一！初代Claude没出新手村",
+      "url": "https://aiera.com.cn/2026/12/19/other/admin/128416/%e4%b8%a4%e5%b9%b4%e4%ba%86%ef%bc%8cai%e6%89%93%e5%ae%9d%e5%8f%af%e6%a2%a6%ef%bc%8c%e7%bb%88%e6%8b%bf%e5%a4%a9%e6%a2%af%e7%ac%ac%e4%b8%80%ef%bc%81%e5%88%9d%e4%bb%a3claude%e6%b2%a1%e5%87%ba%e6%96%b0/",
+      "publishedAt": "2026-12-19T00:03:31Z"
     },
     {
       "source": "新智元",
-      "title": "深夜炸场！Skydive泄密风波撞上π₁发布，疯狂72小时，迎来惊天反转",
-      "url": "https://aiera.com.cn/2026/12/18/other/admin/128274/%e6%b7%b1%e5%a4%9c%e7%82%b8%e5%9c%ba%ef%bc%81skydive%e6%b3%84%e5%af%86%e9%a3%8e%e6%b3%a2%e6%92%9e%e4%b8%8a%cf%80%e2%82%81%e5%8f%91%e5%b8%83%ef%bc%8c%e7%96%af%e7%8b%8272%e5%b0%8f%e6%97%b6%ef%bc%8c/",
-      "publishedAt": "2026-12-18T00:02:37Z"
+      "title": "英伟达的卡，卡不住中国智驾了？华为云悄悄憋出一个大招！",
+      "url": "https://aiera.com.cn/2026/12/19/other/admin/128399/%e8%8b%b1%e4%bc%9f%e8%be%be%e7%9a%84%e5%8d%a1%ef%bc%8c%e5%8d%a1%e4%b8%8d%e4%bd%8f%e4%b8%ad%e5%9b%bd%e6%99%ba%e9%a9%be%e4%ba%86%ef%bc%9f%e5%8d%8e%e4%b8%ba%e4%ba%91%e6%82%84%e6%82%84%e6%86%8b%e5%87%ba/",
+      "publishedAt": "2026-12-19T00:03:12Z"
     },
     {
       "source": "新智元",
-      "title": "准确率仅56%！视频理解基准VIKON用「知识冲突」考倒13款大模型",
-      "url": "https://aiera.com.cn/2026/12/18/other/admin/128245/%e5%87%86%e7%a1%ae%e7%8e%87%e4%bb%8556%ef%bc%81%e8%a7%86%e9%a2%91%e7%90%86%e8%a7%a3%e5%9f%ba%e5%87%86vikon%e7%94%a8%e3%80%8c%e7%9f%a5%e8%af%86%e5%86%b2%e7%aa%81%e3%80%8d%e8%80%83%e5%80%9213%e6%ac%be/",
-      "publishedAt": "2026-12-18T00:01:48Z"
+      "title": "2027，超级智能之年：新智元ALL in ASI英雄帖",
+      "url": "https://aiera.com.cn/2026/12/19/other/admin/128389/2027%ef%bc%8c%e8%b6%85%e7%ba%a7%e6%99%ba%e8%83%bd%e4%b9%8b%e5%b9%b4%ef%bc%9a%e6%96%b0%e6%99%ba%e5%85%83all-in-asi%e8%8b%b1%e9%9b%84%e5%b8%96/",
+      "publishedAt": "2026-12-19T00:02:58Z"
     },
     {
       "source": "新智元",
-      "title": "豆包工作日活冲破1200万！进厂一年省下3000万电费，双11追单抢爆款",
-      "url": "https://aiera.com.cn/2026/12/18/other/admin/128234/%e8%b1%86%e5%8c%85%e5%b7%a5%e4%bd%9c%e6%97%a5%e6%b4%bb%e5%86%b2%e7%a0%b41200%e4%b8%87%ef%bc%81%e8%bf%9b%e5%8e%82%e4%b8%80%e5%b9%b4%e7%9c%81%e4%b8%8b3000%e4%b8%87%e7%94%b5%e8%b4%b9%ef%bc%8c%e5%8f%8c11/",
-      "publishedAt": "2026-12-18T00:01:30Z"
+      "title": "Dario谈Mythos：本来能印钞票，我们本可以拿它碾压对手",
+      "url": "https://aiera.com.cn/2026/12/19/other/admin/128379/dario%e8%b0%88mythos%ef%bc%9a%e6%9c%ac%e6%9d%a5%e8%83%bd%e5%8d%b0%e9%92%9e%e7%a5%a8%ef%bc%8c%e6%88%91%e4%bb%ac%e6%9c%ac%e5%8f%af%e4%bb%a5%e6%8b%bf%e5%ae%83%e7%a2%be%e5%8e%8b%e5%af%b9%e6%89%8b/",
+      "publishedAt": "2026-12-19T00:02:45Z"
     },
     {
       "source": "新智元",
-      "title": "美国CS专业爆冷，在读生暴跌近20%！年轻人转头学修空调",
-      "url": "https://aiera.com.cn/2026/12/18/other/admin/128219/%e7%be%8e%e5%9b%bdcs%e4%b8%93%e4%b8%9a%e7%88%86%e5%86%b7%ef%bc%8c%e5%9c%a8%e8%af%bb%e7%94%9f%e6%9a%b4%e8%b7%8c%e8%bf%9120%ef%bc%81%e5%b9%b4%e8%bd%bb%e4%ba%ba%e8%bd%ac%e5%a4%b4%e5%ad%a6%e4%bf%ae/",
-      "publishedAt": "2026-12-18T00:01:01Z"
+      "title": "内部信曝光！OpenAI下达全员死命令：全员搞钱，还是搞钱",
+      "url": "https://aiera.com.cn/2026/12/19/other/admin/128366/%e5%86%85%e9%83%a8%e4%bf%a1%e6%9b%9d%e5%85%89%ef%bc%81openai%e4%b8%8b%e8%be%be%e5%85%a8%e5%91%98%e6%ad%bb%e5%91%bd%e4%bb%a4%ef%bc%9a%e5%85%a8%e5%91%98%e6%90%9e%e9%92%b1%ef%bc%8c%e8%bf%98%e6%98%af/",
+      "publishedAt": "2026-12-19T00:02:05Z"
     },
     {
       "source": "新智元",
-      "title": "火山引擎发布 AI 视频云产品矩阵，覆盖视频生产、生成式直播与实时交互",
-      "url": "https://aiera.com.cn/2026/12/17/other/admin/128202/%e7%81%ab%e5%b1%b1%e5%bc%95%e6%93%8e%e5%8f%91%e5%b8%83-ai-%e8%a7%86%e9%a2%91%e4%ba%91%e4%ba%a7%e5%93%81%e7%9f%a9%e9%98%b5%ef%bc%8c%e8%a6%86%e7%9b%96%e8%a7%86%e9%a2%91%e7%94%9f%e4%ba%a7%e3%80%81/",
-      "publishedAt": "2026-12-17T12:44:03Z"
+      "title": "逼真到颤抖！Meta AI视频新王屠榜，全球4榜第一",
+      "url": "https://aiera.com.cn/2026/12/19/other/admin/128356/%e9%80%bc%e7%9c%9f%e5%88%b0%e9%a2%a4%e6%8a%96%ef%bc%81meta-ai%e8%a7%86%e9%a2%91%e6%96%b0%e7%8e%8b%e5%b1%a0%e6%a6%9c%ef%bc%8c%e5%85%a8%e7%90%834%e6%a6%9c%e7%ac%ac%e4%b8%80/",
+      "publishedAt": "2026-12-19T00:01:42Z"
+    },
+    {
+      "source": "新智元",
+      "title": "网友实测GPT-6.3 Astra：一张阳台照推出小区楼栋和楼层",
+      "url": "https://aiera.com.cn/2026/12/19/other/admin/128338/%e7%bd%91%e5%8f%8b%e5%ae%9e%e6%b5%8bgpt-6-3-astra%ef%bc%9a%e4%b8%80%e5%bc%a0%e9%98%b3%e5%8f%b0%e7%85%a7%e6%8e%a8%e5%87%ba%e5%b0%8f%e5%8c%ba%e6%a5%bc%e6%a0%8b%e5%92%8c%e6%a5%bc%e5%b1%82/",
+      "publishedAt": "2026-12-19T00:00:52Z"
+    },
+    {
+      "source": "新智元",
+      "title": "Skydive帮人复刻自己！30分钟做出原型，开源一天多破万星",
+      "url": "https://aiera.com.cn/2026/12/19/other/admin/128324/skydive%e5%b8%ae%e4%ba%ba%e5%a4%8d%e5%88%bb%e8%87%aa%e5%b7%b1%ef%bc%8130%e5%88%86%e9%92%9f%e5%81%9a%e5%87%ba%e5%8e%9f%e5%9e%8b%ef%bc%8c%e5%bc%80%e6%ba%90%e4%b8%80%e5%a4%a9%e5%a4%9a%e7%a0%b4%e4%b8%87/",
+      "publishedAt": "2026-12-19T00:00:20Z"
+    },
+    {
+      "source": "量子位",
+      "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
+      "url": "https://www.qbitai.com/2026/12/517984.html",
+      "publishedAt": "2026-12-18T14:40:25Z"
+    },
+    {
+      "source": "量子位",
+      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+      "url": "https://www.qbitai.com/2026/12/517972.html",
+      "publishedAt": "2026-12-18T13:33:17Z"
+    },
+    {
+      "source": "量子位",
+      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+      "url": "https://www.qbitai.com/2026/12/517873.html",
+      "publishedAt": "2026-12-18T09:38:37Z"
+    },
+    {
+      "source": "量子位",
+      "title": "对话陈安妮：搞破产了都要做仿生Agent",
+      "url": "https://www.qbitai.com/2026/12/517876.html",
+      "publishedAt": "2026-12-18T09:38:27Z"
+    },
+    {
+      "source": "量子位",
+      "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+      "url": "https://www.qbitai.com/2026/12/517864.html",
+      "publishedAt": "2026-12-18T09:32:41Z"
+    },
+    {
+      "source": "量子位",
+      "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
+      "url": "https://www.qbitai.com/2026/12/517852.html",
+      "publishedAt": "2026-12-18T00:55:23Z"
     },
     {
       "source": "量子位",
@@ -91,42 +139,6 @@
       "publishedAt": "2026-12-17T10:00:11Z"
     },
     {
-      "source": "量子位",
-      "title": "AIROB消费级四足机器人Brio首次公开亮相",
-      "url": "https://www.qbitai.com/2026/12/517780.html",
-      "publishedAt": "2026-12-17T09:49:46Z"
-    },
-    {
-      "source": "量子位",
-      "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
-      "url": "https://www.qbitai.com/2026/12/517765.html",
-      "publishedAt": "2026-12-17T09:34:39Z"
-    },
-    {
-      "source": "新智元",
-      "title": "AIROB消费级四足机器人Brio首次公开亮相",
-      "url": "https://aiera.com.cn/2026/12/17/other/admin/128197/airob%e6%b6%88%e8%b4%b9%e7%ba%a7%e5%9b%9b%e8%b6%b3%e6%9c%ba%e5%99%a8%e4%ba%babrio%e9%a6%96%e6%ac%a1%e5%85%ac%e5%bc%80%e4%ba%ae%e7%9b%b8/",
-      "publishedAt": "2026-12-17T08:22:41Z"
-    },
-    {
-      "source": "量子位",
-      "title": "762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？",
-      "url": "https://www.qbitai.com/2026/12/517698.html",
-      "publishedAt": "2026-12-17T07:50:00Z"
-    },
-    {
-      "source": "量子位",
-      "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
-      "url": "https://www.qbitai.com/2026/12/517693.html",
-      "publishedAt": "2026-12-17T06:04:03Z"
-    },
-    {
-      "source": "量子位",
-      "title": "覆盖 2.5 亿+真实源码，AnySearch 全面升级代码搜索能力",
-      "url": "https://www.qbitai.com/2026/12/517687.html",
-      "publishedAt": "2026-12-17T05:39:59Z"
-    },
-    {
       "source": "机器之心",
       "title": "6台相机如何搞定空间/体积视频重建？清华等斩获SIGGRAPH Asia 2026顶级挑战赛冠军",
       "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081201&idx=3&sn=2cca0ef0a732a635b178ab59dafea7b7",
@@ -143,18 +155,6 @@
       "title": "AI音乐SOTA模型开源，ACE Music v1技术秘密大公开",
       "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081201&idx=1&sn=5105fb13ee35c9da886f21a3283462da",
       "publishedAt": "2026-12-17T04:09:00Z"
-    },
-    {
-      "source": "量子位",
-      "title": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
-      "url": "https://www.qbitai.com/2026/12/517675.html",
-      "publishedAt": "2026-12-17T03:24:00Z"
-    },
-    {
-      "source": "新智元",
-      "title": "OpenAI用自家AI造辣椒芯片，最高碾压英伟达17倍！",
-      "url": "https://aiera.com.cn/2026/12/17/other/admin/128194/openai%e7%94%a8%e8%87%aa%e5%ae%b6ai%e9%80%a0%e8%be%a3%e6%a4%92%e8%8a%af%e7%89%87%ef%bc%8c%e6%9c%80%e9%ab%98%e7%a2%be%e5%8e%8b%e8%8b%b1%e4%bc%9f%e8%be%be17%e5%80%8d%ef%bc%81/",
-      "publishedAt": "2026-12-17T00:04:15Z"
     },
     {
       "source": "机器之心",
