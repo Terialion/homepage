@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T03:54:22Z",
+  "generatedAt": "2026-12-22T05:30:20Z",
   "sources": [
     {
       "name": "新智元",
@@ -18,6 +18,84 @@
     }
   ],
   "items": [
+    {
+      "source": "量子位",
+      "title": "2026「节点鲲鹏榜」正式揭晓：十大榜单见证中国商业新增长",
+      "url": "https://www.qbitai.com/2026/12/518713.html",
+      "publishedAt": "2026-12-22T03:41:04Z"
+    },
+    {
+      "source": "量子位",
+      "title": "2027节点增长大会成功举办，AI如何重构增长，20余位嘉宾给出答案！",
+      "url": "https://www.qbitai.com/2026/12/518701.html",
+      "publishedAt": "2026-12-22T03:36:11Z"
+    },
+    {
+      "source": "量子位",
+      "title": "《中国具身智能商业化报告（2026）》发布，五大年度科技榜单揭晓",
+      "url": "https://www.qbitai.com/2026/12/518693.html",
+      "publishedAt": "2026-12-22T03:30:30Z"
+    },
+    {
+      "source": "量子位",
+      "title": "报告：万亿市场实际收入38亿，具身智能的泡沫挤到哪一步了？",
+      "url": "https://www.qbitai.com/2026/12/518687.html",
+      "publishedAt": "2026-12-22T03:25:17Z"
+    },
+    {
+      "source": "量子位",
+      "title": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
+      "url": "https://www.qbitai.com/2026/12/518584.html",
+      "publishedAt": "2026-12-22T01:43:14Z"
+    },
+    {
+      "source": "量子位",
+      "title": "魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车",
+      "url": "https://www.qbitai.com/2026/12/518576.html",
+      "publishedAt": "2026-12-22T01:33:20Z"
+    },
+    {
+      "source": "量子位",
+      "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+      "url": "https://www.qbitai.com/2026/12/518477.html",
+      "publishedAt": "2026-12-22T00:34:48Z"
+    },
+    {
+      "source": "量子位",
+      "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+      "url": "https://www.qbitai.com/2026/12/518444.html",
+      "publishedAt": "2026-12-21T18:42:33Z"
+    },
+    {
+      "source": "量子位",
+      "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+      "url": "https://www.qbitai.com/2026/12/518393.html",
+      "publishedAt": "2026-12-21T18:26:18Z"
+    },
+    {
+      "source": "量子位",
+      "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
+      "url": "https://www.qbitai.com/2026/12/518369.html",
+      "publishedAt": "2026-12-21T10:55:33Z"
+    },
+    {
+      "source": "机器之心",
+      "title": "T-RO | Haptic SLAM：让机器人在操作中感知世界，统一触觉感知、规划与控制",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081869&idx=3&sn=8e918c930931ecd219c0eade39d51105",
+      "publishedAt": "2026-12-21T04:04:00Z"
+    },
+    {
+      "source": "机器之心",
+      "title": "平均年龄25岁，见证华人AI青年创新力量｜2026云程奖颁奖典礼暨云程After Party",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081869&idx=2&sn=63e983cb87c51447a5ee4aa67144f071",
+      "publishedAt": "2026-12-21T04:04:00Z"
+    },
+    {
+      "source": "机器之心",
+      "title": "这回轮到Anthropic被封了！开发者直接「拔网线」，英伟达也下场了",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081869&idx=1&sn=7375ef32a47228f62de4af469091b323",
+      "publishedAt": "2026-12-21T04:04:00Z"
+    },
     {
       "source": "新智元",
       "title": "突发！Anthropic全面禁止下一代Claude大模型预训练研发",
@@ -61,60 +139,6 @@
       "publishedAt": "2026-12-21T00:00:34Z"
     },
     {
-      "source": "量子位",
-      "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
-      "url": "https://www.qbitai.com/2026/12/518200.html",
-      "publishedAt": "2026-12-20T13:21:15Z"
-    },
-    {
-      "source": "量子位",
-      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
-      "url": "https://www.qbitai.com/2026/12/518186.html",
-      "publishedAt": "2026-12-20T13:10:09Z"
-    },
-    {
-      "source": "量子位",
-      "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
-      "url": "https://www.qbitai.com/2026/12/518072.html",
-      "publishedAt": "2026-12-20T12:53:41Z"
-    },
-    {
-      "source": "量子位",
-      "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
-      "url": "https://www.qbitai.com/2026/12/518024.html",
-      "publishedAt": "2026-12-20T12:47:42Z"
-    },
-    {
-      "source": "量子位",
-      "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
-      "url": "https://www.qbitai.com/2026/12/518027.html",
-      "publishedAt": "2026-12-20T09:23:58Z"
-    },
-    {
-      "source": "量子位",
-      "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
-      "url": "https://www.qbitai.com/2026/12/518025.html",
-      "publishedAt": "2026-12-20T09:19:59Z"
-    },
-    {
-      "source": "量子位",
-      "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
-      "url": "https://www.qbitai.com/2026/12/518022.html",
-      "publishedAt": "2026-12-20T07:11:46Z"
-    },
-    {
-      "source": "量子位",
-      "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
-      "url": "https://www.qbitai.com/2026/12/518015.html",
-      "publishedAt": "2026-12-20T07:04:25Z"
-    },
-    {
-      "source": "量子位",
-      "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
-      "url": "https://www.qbitai.com/2026/12/518018.html",
-      "publishedAt": "2026-12-20T07:02:36Z"
-    },
-    {
       "source": "机器之心",
       "title": "全网痛斥！Anthropic彻底禁止Claude用于AI开发，试图垄断前沿智能",
       "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081732&idx=3&sn=bc5abf9093a0c25a9940330c7b2814e8",
@@ -151,12 +175,6 @@
       "publishedAt": "2026-12-20T00:03:21Z"
     },
     {
-      "source": "量子位",
-      "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
-      "url": "https://www.qbitai.com/2026/12/518011.html",
-      "publishedAt": "2026-12-19T15:59:08Z"
-    },
-    {
       "source": "机器之心",
       "title": "告别长序列OOM与动态拖尾！浙大等将TTT引入前馈驾驶重建，提速5.9倍、跨数据集全面领跑",
       "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081636&idx=3&sn=1c1add7e9f9d85e1ac79d2edf52d4889",
@@ -179,24 +197,6 @@
       "title": "GPT-6.3 Astra刚刚及格，GPT-6.2只有31分！这份考卷让9个大模型连当10天机器人「送咖啡、拿药瓶、收餐台」，6个不到7分",
       "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081517&idx=3&sn=f3bc12234828fe9d9d7331f8c51af7f0",
       "publishedAt": "2026-12-18T14:29:00Z"
-    },
-    {
-      "source": "机器之心",
-      "title": "「逼走」Jeff Dean，布林豪赌RSI，谷歌内部算力争夺战曝光",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081517&idx=2&sn=407f21c2f10daeccc84124d43530f99c",
-      "publishedAt": "2026-12-18T14:29:00Z"
-    },
-    {
-      "source": "机器之心",
-      "title": "GPT-6.3 Astra封神视频，被打假了？",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081517&idx=1&sn=27cf0b9c4717258299d2b946edf38336",
-      "publishedAt": "2026-12-18T14:29:00Z"
-    },
-    {
-      "source": "机器之心",
-      "title": "6台相机如何搞定空间/体积视频重建？清华等斩获SIGGRAPH Asia 2026顶级挑战赛冠军",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081201&idx=3&sn=2cca0ef0a732a635b178ab59dafea7b7",
-      "publishedAt": "2026-12-17T04:09:00Z"
     }
   ]
 }
