@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T04:35:45Z",
+  "generatedAt": "2026-12-26T04:32:45Z",
   "sources": [
     {
       "name": "新智元",
@@ -20,6 +20,72 @@
   "items": [
     {
       "source": "量子位",
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "url": "https://www.qbitai.com/2026/12/519593.html",
+      "publishedAt": "2026-12-26T01:57:19Z"
+    },
+    {
+      "source": "量子位",
+      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "url": "https://www.qbitai.com/2026/12/519541.html",
+      "publishedAt": "2026-12-26T01:53:26Z"
+    },
+    {
+      "source": "量子位",
+      "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/519504.html",
+      "publishedAt": "2026-12-26T01:41:15Z"
+    },
+    {
+      "source": "量子位",
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "url": "https://www.qbitai.com/2026/12/519501.html",
+      "publishedAt": "2026-12-25T07:33:54Z"
+    },
+    {
+      "source": "量子位",
+      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+      "url": "https://www.qbitai.com/2026/12/519486.html",
+      "publishedAt": "2026-12-25T07:27:55Z"
+    },
+    {
+      "source": "量子位",
+      "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+      "url": "https://www.qbitai.com/2026/12/519467.html",
+      "publishedAt": "2026-12-25T07:24:56Z"
+    },
+    {
+      "source": "量子位",
+      "title": "罕见，马斯克刚收购了一家德国公司",
+      "url": "https://www.qbitai.com/2026/12/519455.html",
+      "publishedAt": "2026-12-25T06:46:15Z"
+    },
+    {
+      "source": "量子位",
+      "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+      "url": "https://www.qbitai.com/2026/12/519436.html",
+      "publishedAt": "2026-12-25T06:04:38Z"
+    },
+    {
+      "source": "机器之心",
+      "title": "从密集特征到紧凑隐空间，中科院、国防科大联合提出60Hz实时世界动作模型CoLa-WAM",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083111&idx=3&sn=fa9090d260c954563693543a4dc86a88",
+      "publishedAt": "2026-12-25T04:04:00Z"
+    },
+    {
+      "source": "机器之心",
+      "title": "机器人如何跟上产线变化？走进三星RX Lab China",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083111&idx=2&sn=c08571b3da38acfb24ab523207070179",
+      "publishedAt": "2026-12-25T04:04:00Z"
+    },
+    {
+      "source": "机器之心",
+      "title": "仅用开源数据打穿具身预训练，潜界开源Versal，给Agent一双听话的「手」",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083111&idx=1&sn=9a4f99eed8d2ac62d4711199560d7d8b",
+      "publishedAt": "2026-12-25T04:04:00Z"
+    },
+    {
+      "source": "量子位",
       "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
       "url": "https://www.qbitai.com/2026/12/519396.html",
       "publishedAt": "2026-12-25T03:44:33Z"
@@ -29,36 +95,6 @@
       "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
       "url": "https://www.qbitai.com/2026/12/519374.html",
       "publishedAt": "2026-12-25T03:37:53Z"
-    },
-    {
-      "source": "量子位",
-      "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
-      "url": "https://www.qbitai.com/2026/12/519354.html",
-      "publishedAt": "2026-12-25T01:13:15Z"
-    },
-    {
-      "source": "量子位",
-      "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
-      "url": "https://www.qbitai.com/2026/12/519330.html",
-      "publishedAt": "2026-12-24T10:35:52Z"
-    },
-    {
-      "source": "量子位",
-      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
-      "url": "https://www.qbitai.com/2026/12/519324.html",
-      "publishedAt": "2026-12-24T09:46:28Z"
-    },
-    {
-      "source": "量子位",
-      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
-      "url": "https://www.qbitai.com/2026/12/519301.html",
-      "publishedAt": "2026-12-24T09:07:01Z"
-    },
-    {
-      "source": "量子位",
-      "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
-      "url": "https://www.qbitai.com/2026/12/519293.html",
-      "publishedAt": "2026-12-24T08:09:12Z"
     },
     {
       "source": "机器之心",
@@ -77,24 +113,6 @@
       "title": "国产具身Harness出手，DeepSeek仿真成绩反超GPT-6 Astra",
       "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082804&idx=1&sn=1a11157eea28d30cf662b897c058899b",
       "publishedAt": "2026-12-24T08:00:00Z"
-    },
-    {
-      "source": "量子位",
-      "title": "Claude Code之父自曝已告别命令行",
-      "url": "https://www.qbitai.com/2026/12/519147.html",
-      "publishedAt": "2026-12-24T07:39:15Z"
-    },
-    {
-      "source": "量子位",
-      "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
-      "url": "https://www.qbitai.com/2026/12/519232.html",
-      "publishedAt": "2026-12-24T06:59:29Z"
-    },
-    {
-      "source": "量子位",
-      "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
-      "url": "https://www.qbitai.com/2026/12/519214.html",
-      "publishedAt": "2026-12-24T06:45:06Z"
     },
     {
       "source": "机器之心",
@@ -179,24 +197,6 @@
       "title": "突发，OpenAI绝密新模型GPT-Ada曝光！奥特曼：强大到可怕",
       "url": "https://aiera.com.cn/2026/12/23/other/admin/129033/%e7%aa%81%e5%8f%91%ef%bc%8copenai%e7%bb%9d%e5%af%86%e6%96%b0%e6%a8%a1%e5%9e%8bgpt-ada%e6%9b%9d%e5%85%89%ef%bc%81%e5%a5%a5%e7%89%b9%e6%9b%bc%ef%bc%9a%e5%bc%ba%e5%a4%a7%e5%88%b0%e5%8f%af%e6%80%95/",
       "publishedAt": "2026-12-23T00:06:02Z"
-    },
-    {
-      "source": "机器之心",
-      "title": "让生图系统学会「用对参考」：LongBanana用4670项检查，拆解多图生成的错误",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082263&idx=3&sn=a37c020b23069b97a9237a15ac8418b4",
-      "publishedAt": "2026-12-22T09:02:00Z"
-    },
-    {
-      "source": "机器之心",
-      "title": "Claude Opus 5.6好不好用？它好像不太想让你用",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082263&idx=2&sn=9a53ea67d5187abbe8eded16fea043b7",
-      "publishedAt": "2026-12-22T09:02:00Z"
-    },
-    {
-      "source": "机器之心",
-      "title": "GPT-Ada强势杀入具身，「动作模型」就没用了？这里有个新答案",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651082263&idx=1&sn=1c3bc57c41759bba34ce9d6de57ee12b",
-      "publishedAt": "2026-12-22T09:02:00Z"
     }
   ]
 }
